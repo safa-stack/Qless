@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q-LESS | Premium Bookings</title>
+    <!-- High-end Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --black: #0a0a0a;
+            --white: #ffffff;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--black); color: var(--white); }
+
+        /* 1. Header */
+        header {
+            position: fixed;
+            width: 100%;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--glass);
+        }
+        .logo { 
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem; 
+            color: var(--gold); 
+            letter-spacing: 2px;
+        }
+
+        /* 2. Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            /* Professional Barber Background with Dark Overlay */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(10,10,10,1)), 
+                        url('https://unsplash.com');
+            background-size: cover;
+            background-position: center;
+            padding: 0 10%;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+
+        .btn-primary {
+            padding: 18px 40px;
+            background-color: var(--gold);
+            color: var(--black);
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 4px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--white);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Q-LESS</div>
+    <nav style="font-size: 0.8rem; font-weight: 600; letter-spacing: 1px;">
+        SERVICES &nbsp; | &nbsp; PARTNERS &nbsp; | &nbsp; CONTACT
+    </nav>
+</header>
+
+<section class="hero">
+    <p>Gulshan-e-Hadeed's Premier Network</p>
+    <h1>Your Time is the <br>Ultimate Luxury.</h1>
+    <a href="#booking" class="btn-primary">Secure Your Slot</a>
+</section>
+
+</body>
+<!-- 3. How It Works Section -->
+<section id="how-it-works" style="padding: 100px 8%; background-color: #0a0a0a;">
+    <div style="text-align: center; margin-bottom: 60px;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--gold); margin-bottom: 15px;">The Q-LESS Experience</h2>
+        <p style="color: #888; font-weight: 300;">Three steps to reclaim your day.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px;">
+        <!-- Step 1 -->
+        <div class="step-card" style="text-align: center; padding: 40px; background: var(--glass); border-radius: 8px; border: 1px solid rgba(212, 175, 55, 0.1);">
+            <div style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;">01</div>
+            <h3 style="margin-bottom: 15px; letter-spacing: 1px;">SELECT MASTER</h3>
+            <p style="color: #aaa; font-size: 0.9rem; line-height: 1.6;">Browse our curated network of Phase 1 & 2's most skilled barbers and master tailors.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card" style="text-align: center; padding: 40px; background: var(--glass); border-radius: 8px; border: 1px solid rgba(212, 175, 55, 0.1);">
+            <div style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;">02</div>
+            <h3 style="margin-bottom: 15px; letter-spacing: 1px;">PICK MOMENT</h3>
+            <p style="color: #aaa; font-size: 0.9rem; line-height: 1.6;">Select a precise date and time slot that fits your lifestyle through our seamless interface.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card" style="text-align: center; padding: 40px; background: var(--glass); border-radius: 8px; border: 1px solid rgba(212, 175, 55, 0.1);">
+            <div style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;">03</div>
+            <h3 style="margin-bottom: 15px; letter-spacing: 1px;">SKIP QUEUE</h3>
+            <p style="color: #aaa; font-size: 0.9rem; line-height: 1.6;">Arrive and be served instantly. Your chair is reserved exclusively for you.</p>
+        </div>
+    </div>
+</section>
+<!-- 4. Service Categories Section -->
+<section id="services" style="padding: 100px 8%; background-color: #050505;">
+    <div style="text-align: left; margin-bottom: 60px;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--white); border-left: 4px solid var(--gold); padding-left: 20px;">OUR SPECIALTIES</h2>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+        <!-- Barbering -->
+        <div class="service-card" style="position: relative; overflow: hidden; border-radius: 12px; height: 400px; background: url('https://unsplash.com'); background-size: cover;">
+            <div style="position: absolute; bottom: 0; width: 100%; padding: 30px; background: linear-gradient(transparent, #000); text-align: left;">
+                <h3 style="color: var(--gold); margin-bottom: 10px;">ELITE BARBERING</h3>
+                <p style="font-size: 0.85rem; color: #ccc;">Precision fades and traditional hot towel shaves for the modern gentleman.</p>
+            </div>
+        </div>
+
+        <!-- Tailoring -->
+        <div class="service-card" style="position: relative; overflow: hidden; border-radius: 12px; height: 400px; background: url('https://unsplash.com'); background-size: cover;">
+            <div style="position: absolute; bottom: 0; width: 100%; padding: 30px; background: linear-gradient(transparent, #000); text-align: left;">
+                <h3 style="color: var(--gold); margin-bottom: 10px;">BESPOKE TAILORING</h3>
+                <p style="font-size: 0.85rem; color: #ccc;">Master-crafted Shalwar Kameez and Formal Suits stitched to perfection.</p>
+            </div>
+        </div>
+
+        <!-- Bridal -->
+        <div class="service-card" style="position: relative; overflow: hidden; border-radius: 12px; height: 400px; background: url('https://unsplash.com'); background-size: cover;">
+            <div style="position: absolute; bottom: 0; width: 100%; padding: 30px; background: linear-gradient(transparent, #000); text-align: left;">
+                <h3 style="color: var(--gold); margin-bottom: 10px;">BRIDAL & WEDDING</h3>
+                <p style="font-size: 0.85rem; color: #ccc;">Exclusive consultation and stitching for your most important celebrations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- 5. Featured Partners Section -->
+<section id="partners" style="padding: 100px 8%; background-color: #0a0a0a; border-top: 1px solid #111;">
+    <div style="text-align: center; margin-bottom: 50px;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.2rem; color: var(--gold);">EXCLUSIVELY AT</h2>
+        <p style="color: #666; letter-spacing: 2px;">CERTIFIED Q-LESS PARTNERS IN HADEED</p>
+    </div>
+    
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; opacity: 0.8;">
+        <div style="text-align: center; min-width: 200px;">
+            <h4 style="color: #fff; margin-bottom: 5px;">Smart Cut Saloon</h4>
+            <p style="font-size: 0.7rem; color: var(--gold);">PHASE 1 COMMERCIAL</p>
+        </div>
+        <div style="text-align: center; min-width: 200px;">
+            <h4 style="color: #fff; margin-bottom: 5px;">Executive Stitch</h4>
+            <p style="font-size: 0.7rem; color: var(--gold);">PHASE 2 (NEAR MASJID-E-KUBA)</p>
+        </div>
+        <div style="text-align: center; min-width: 200px;">
+            <h4 style="color: #fff; margin-bottom: 5px;">The Grooming Lab</h4>
+            <p style="font-size: 0.7rem; color: var(--gold);">DOUBLE ROAD EXT.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. Pricing & Membership Section -->
+<section id="pricing" style="padding: 100px 8%; background-color: #050505;">
+    <div style="text-align: center; margin-bottom: 60px;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--white);">MEMBERSHIP TIERS</h2>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto;">
+        <!-- Basic -->
+        <div style="padding: 40px; background: #0a0a0a; border: 1px solid #222; border-radius: 12px; text-align: center;">
+            <h3 style="color: #fff; margin-bottom: 10px;">BASIC</h3>
+            <div style="font-size: 2rem; color: var(--gold); margin-bottom: 20px;">FREE</div>
+            <ul style="list-style: none; color: #888; font-size: 0.9rem; line-height: 2;">
+                <li>Standard Booking Slots</li>
+                <li>Hadeed Phase 1 & 2 Access</li>
+                <li>Email Confirmation</li>
+            </ul>
+        </div>
+
+        <!-- Elite -->
+        <div style="padding: 40px; background: #0a0a0a; border: 2px solid var(--gold); border-radius: 12px; text-align: center; transform: translateY(-10px); box-shadow: 0 10px 30px rgba(212,175,55,0.1);">
+            <div style="background: var(--gold); color: #000; padding: 5px 0; font-size: 0.7rem; font-weight: 800; border-radius: 4px; margin-bottom: 15px;">MOST POPULAR</div>
+            <h3 style="color: #fff; margin-bottom: 10px;">ELITE</h3>
+            <div style="font-size: 2rem; color: var(--gold); margin-bottom: 20px;">Rs. 2,000<span style="font-size: 0.8rem; color: #555;">/mo</span></div>
+            <ul style="list-style: none; color: #fff; font-size: 0.9rem; line-height: 2;">
+                <li>Priority Peak-Hour Slots</li>
+                <li>Free Beverage at Lounge</li>
+                <li>SMS Reminders</li>
+                <li>Home Consultation (Tailors)</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- 7. Booking Section -->
+<section id="booking" style="padding: 100px 8%; background-color: #0a0a0a;">
+    <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+        
+        <div data-aos="fade-right">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--white); margin-bottom: 20px;">Reserve Your <span style="color: var(--gold);">Moment.</span></h2>
+            <p style="color: #666; margin-bottom: 30px;">Appointments are limited to ensure quality. Secure your slot with Gulshan-e-Hadeed's finest artisans.</p>
+            <div style="color: var(--gold); font-size: 0.9rem; letter-spacing: 1px;">
+                <i class="fas fa-check"></i> INSTANT CONFIRMATION<br>
+                <i class="fas fa-check"></i> NO PRE-PAYMENT REQUIRED
+            </div>
+        </div>
+
+        <div style="background: #111; padding: 40px; border-radius: 15px; border: 1px solid #222;" data-aos="fade-left">
+            <form id="finalBookingForm">
+                <div style="margin-bottom: 15px;">
+                    <label style="color: var(--gold); font-size: 0.7rem; text-transform: uppercase;">Service Provider</label>
+                    <select id="shop_select" style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 5px; margin-top: 5px;">
+                        <option>Smart Cut Saloon (Phase 1)</option>
+                        <option>Executive Stitch (Phase 2)</option>
+                        <option>The Grooming Lab (Double Road)</option>
+                    </select>
+                </div>
+
+                <div style="display: flex; gap: 15px; margin-bottom: 15px;">
+                    <div style="flex: 1;">
+                        <label style="color: var(--gold); font-size: 0.7rem; text-transform: uppercase;">Date</label>
+                        <input type="date" id="date_select" required style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 5px; margin-top: 5px;">
+                    </div>
+                    <div style="flex: 1;">
+                        <label style="color: var(--gold); font-size: 0.7rem; text-transform: uppercase;">Time</label>
+                        <input type="time" id="time_select" required style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 5px; margin-top: 5px;">
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label style="color: var(--gold); font-size: 0.7rem; text-transform: uppercase;">Contact Number</label>
+                    <input type="tel" placeholder="03XX-XXXXXXX" required style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 5px; margin-top: 5px;">
+                </div>
+
+                <div style="margin-bottom: 25px;">
+                    <label style="color: var(--gold); font-size: 0.7rem; text-transform: uppercase;">Special Instructions</label>
+                    <textarea placeholder="e.g. Skin sensitivity or specific stitching style" style="width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 5px; margin-top: 5px; height: 80px;"></textarea>
+                </div>
+
+                <button type="submit" style="width: 100%; padding: 15px; background: var(--gold); color: black; border: none; font-weight: 800; border-radius: 5px; cursor: pointer; text-transform: uppercase;">Confirm Appointment</button>
+            </form>
+            <!-- HIDDEN ADMIN LINK -->
+            <p style="text-align: center; margin-top: 15px; font-size: 0.6rem; color: #333; cursor: pointer;" onclick="exportAdminReport()">Admin Export</p>
+        </div>
+    </div>
+</section>
+
+<!-- 8. Testimonials Section -->
+<section style="padding: 100px 8%; background-color: #050505; text-align: center;">
+    <h2 style="font-family: 'Playfair Display', serif; color: var(--gold); margin-bottom: 50px;">CLIENT VOICES</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+        <div style="padding: 30px; border-left: 2px solid var(--gold); background: #0a0a0a;">
+            <p style="font-style: italic; color: #ccc;">"The only way I get my haircut now. No more waiting at Smart Cut on Sundays."</p>
+            <h5 style="margin-top: 15px; color: var(--gold);">— Zeeshan Ahmed</h5>
+        </div>
+        <div style="padding: 30px; border-left: 2px solid var(--gold); background: #0a0a0a;">
+            <p style="font-style: italic; color: #ccc;">"Elite membership is worth it just for the priority tailoring slots during Eid season."</p>
+            <h5 style="margin-top: 15px; color: var(--gold);">— Maria K.</h5>
+        </div>
+    </div>
+</section>
+
+<footer style="padding: 50px 8%; background: #000; border-top: 1px solid #111; text-align: center; color: #444; font-size: 0.8rem;">
+    <p>Q-LESS ENTREPRENEURSHIP PROJECT | SZABIST 2024</p>
+    <p style="margin-top: 10px;">GULSHAN-E-HADEED, KARACHI, PAKISTAN</p>
+</footer>
+
+<!-- 🚀 HIDDEN BUSINESS LOGIC (Admin Only) -->
+<script>
+    let internalRecords = [];
+    
+    document.getElementById('finalBookingForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const booking = {
+            shop: document.getElementById('shop_select').value,
+            date: document.getElementById('date_select').value,
+            time: document.getElementById('time_select').value,
+            commission: 100 // Hidden Rs. 100 logic
+        };
+
+        internalRecords.push(booking);
+        alert("Thank you! Your appointment at " + booking.shop + " is confirmed.\nSkip the queue and arrive at " + booking.time + ".");
+        this.reset();
+    });
+
+    function exportAdminReport() {
+        if(internalRecords.length === 0) {
+            alert("No data to export yet.");
+            return;
+        }
+        let csv = "Shop,Date,Time,Commission(Rs)\n";
+        internalRecords.forEach(r => {
+            csv += `${r.shop},${r.date},${r.time},${r.commission}\n`;
+        });
+        
+        const blob = new Blob([csv], { type: 'text/csv' });
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'QLess_Revenue_Report.csv';
+        a.click();
+    }
+</script>
+
+</html>
